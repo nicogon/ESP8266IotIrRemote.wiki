@@ -1,4 +1,8 @@
 # Wiki del proyecto
+##Configuracion del entorno
+agregar
+
+
 ## Reseteo
 Se borra la configuracion de wifi y comandos si se aprieta el pulsador de la plaqueta a la misma vez que se conecta el cable usb
 
