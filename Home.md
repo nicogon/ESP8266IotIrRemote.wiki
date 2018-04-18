@@ -35,5 +35,23 @@ Recibe como parametro el codigo a guardar (PRENDER o APAGAR) y contesta con un o
 3. Manejo de errores y actualizacion cada tanto del  la libreria de tiempo
 4. Posibilitar la comunicacion con un servicio MQTT externo 
 
+5.Si sobra tiempo panel de configuracion del mqtt 
+
+
+### 3.
+Las reglas se tienen que guardar como un archivo .regla sobre el file sistem del embebido usando las funciones de SPIFFS.
+El contenido de la misma sera el siguiente formato
+accion-horas-minutos-repite o es unica vez(1 o 0)-Lunes (1 o 0) - M - m - j - v - s - d
+Ej
+de lunes a viernes a las 2  y cuarto de la mañana apagar el aire acondicionado
+APAGAR-2-15-1-1-1-1-1-1-0-0
+Un timer que se ejecute una vez por minuto leera todos los archivos terminados en .regla y evaluara si tiene que ejecutar la accion o no.
+
+ruta 
+/guardarRegla?accion=####&hora=##&minutos=##&repite=#&L=#&M=#&MI=##&J=#&V=#&S=#&D=#
+
+/listarReglas 
+devuelve lista json con las reglas 
+
 
 
